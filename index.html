@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Basil Studio | Websites for Food Businesses</title>
-  <meta name="description" content="Basil Studio builds custom websites for food businesses. Online ordering and checkout, Google Business setup. Starting at $700. Live in 14 days.">
-  <meta property="og:title" content="Basil Studio | Websites for Food Businesses">
-  <meta property="og:description" content="Your customers are searching for you online. Let us make sure they find you, browse your menu, and place an order.">
+  <title>Basil Studio | Websites, Mobile Apps and Booking Systems for Small Businesses</title>
+  <meta name="description" content="Basil Studio builds websites, mobile apps, chat assistants and booking systems for small businesses, so customers can ask questions, book appointments and place orders online.">
+  <meta property="og:title" content="Basil Studio | Websites, Mobile Apps and Booking Systems for Small Businesses">
+  <meta property="og:description" content="Answer enquiries faster. Take bookings online. Basil Studio builds websites, mobile apps, chat assistants and booking systems for small businesses.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,15 +23,15 @@
       </a>
 
       <ul class="nav-links" role="list">
-        <li><a href="#work">Our Work</a></li>
-        <li><a href="#process">14 Days</a></li>
-        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#work">Our work</a></li>
+        <li><a href="#build">What we build</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#pricing">Starter package</a></li>
       </ul>
 
-      <a href="https://wa.me/2347060761165"
-         target="_blank" rel="noopener noreferrer"
-         class="btn btn-primary nav-cta">
-        Get Started on WhatsApp
+      <!-- TODO: Replace the Instagram placeholder links with the live Instagram profile URL when it is opened. -->
+      <a href="#contact" class="btn btn-primary nav-cta">
+        Message us on Instagram
       </a>
 
       <button class="nav-toggle" id="navToggle"
@@ -45,15 +45,15 @@
       </button>
     </div>
   </nav>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
 
   <div class="mobile-menu" id="mobileMenu" hidden>
-    <a href="#work" class="mobile-link">Our Work</a>
-    <a href="#process" class="mobile-link">14 Days</a>
-    <a href="#pricing" class="mobile-link">Pricing</a>
-    <a href="https://wa.me/2347060761165"
-       target="_blank" rel="noopener noreferrer"
-       class="btn btn-primary">
-      Get Started on WhatsApp
+    <a href="#work" class="mobile-link">Our work</a>
+    <a href="#build" class="mobile-link">What we build</a>
+    <a href="#process" class="mobile-link">Process</a>
+    <a href="#pricing" class="mobile-link">Starter package</a>
+    <a href="#contact" class="btn btn-primary">
+      Message us on Instagram
     </a>
   </div>
 
@@ -61,28 +61,26 @@
   <header id="hero" class="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Food Businesses</p>
-        <h1 class="hero-title">We build websites for food businesses that sell.</h1>
+        <p class="eyebrow">For small businesses</p>
+        <h1 class="hero-title">Answer enquiries faster. Take bookings online.</h1>
         <p class="hero-sub">
-          Your customers are searching for you online. Let us make sure they find you, browse your menu, and place an order.
+          Basil Studio builds websites, mobile apps, chat assistants and booking systems for barbers, dentists, restaurants, car detailers, plumbers and other local businesses. Customers can ask a question, book an appointment or place an order without waiting for you to reply.
         </p>
 
         <div class="hero-actions">
-          <a href="https://wa.me/2347060761165"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-primary">
-            Get Started on WhatsApp
+          <a href="#contact" class="btn btn-primary">
+            Message us on Instagram
           </a>
-          <a href="#work" class="btn btn-outline">See Our Work</a>
+          <a href="#build" class="btn btn-outline">See what we build</a>
         </div>
 
-        <p class="hero-proof">Built for Lamie Foods. Live now. Starting at $700. Live in 14 days.</p>
-        <p class="hero-trust">Based in Lagos. Working with food businesses worldwide. Payment in USD.</p>
+        <p class="hero-proof">Live example: Lamie Foods, with online checkout.</p>
+        <p class="hero-trust">For businesses that rely on bookings, orders and repeat customer questions.</p>
       </div>
 
-      <div class="hero-visual">
+      <div class="hero-visual" data-parallax-wrap>
         <div class="device-stage" aria-hidden="true">
-          <div class="laptop-frame">
+          <div class="laptop-frame" data-parallax="0.035">
             <div class="laptop-screen">
               <img
                 src="assets/images/shoplamie-foods.png"
@@ -94,7 +92,7 @@
             </div>
             <div class="laptop-base"></div>
           </div>
-          <div class="phone-frame">
+          <div class="phone-frame" data-parallax="0.075">
             <div class="phone-notch" aria-hidden="true"></div>
             <img
               src="assets/images/shoplamie-foods-mobile.png"
@@ -105,21 +103,34 @@
             >
           </div>
         </div>
-        <p class="hero-caption">Lamie Foods, premium Nigerian chinchin, brand website live now.</p>
+        <p class="hero-caption">Lamie Foods website, with online ordering and checkout.</p>
       </div>
     </div>
   </header>
 
+  <!-- Problem -->
+  <section id="problem" class="section section-white" aria-labelledby="problem-title">
+    <div class="container">
+      <div class="section-intro reveal">
+        <p class="eyebrow">The Problem</p>
+        <h2 id="problem-title" class="section-title">Customers message before they buy.</h2>
+        <p class="section-text">
+          How much is it? Are you open today? Can I book for Saturday? Do you have this in stock? If the reply comes hours later, many customers will book with someone else. We set up a chat assistant that replies straight away, answers common questions and sends customers to your booking page or checkout.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- Case study -->
   <section id="work" class="section section-cream" aria-labelledby="work-title">
     <div class="container work-grid">
-      <div class="work-media reveal">
+      <div class="work-media reveal" data-parallax-wrap>
         <div class="device-stage">
-          <div class="laptop-frame">
+          <div class="laptop-frame" data-parallax="0.035">
             <div class="laptop-screen">
               <img
                 src="assets/images/shoplamie-shop-desktop.png"
-                alt="ShopLamie Foods shop page with flavours and products"
+                alt="Lamie Foods shop page with products and checkout"
                 width="2880"
                 height="1476"
                 loading="lazy"
@@ -127,7 +138,7 @@
             </div>
             <div class="laptop-base"></div>
           </div>
-          <div class="phone-frame">
+          <div class="phone-frame" data-parallax="0.075">
             <div class="phone-notch" aria-hidden="true"></div>
             <img
               src="assets/images/shoplamie-shop-mobile.png"
@@ -142,21 +153,21 @@
 
       <div class="work-copy reveal">
         <p class="eyebrow">Our Work</p>
-        <h2 id="work-title" class="section-title">One real brand, live and selling.</h2>
+        <h2 id="work-title" class="section-title">Live work: Lamie Foods.</h2>
         <p class="section-text">
-          Lamie Foods is a Nigerian snack brand. We built a brand website with product display, flavours, sizes and Paystack checkout. Customers can see the products, choose a size, and order with confidence.
+          Lamie Foods sells snacks online. We built their website with product pages and Paystack checkout, so customers can browse, choose a size and pay without waiting for a reply. For businesses that work by appointment, we also build mobile apps, chat assistants and online booking.
         </p>
 
         <ul class="proof-list" role="list">
-          <li>Real products with real prices</li>
-          <li>Clear flavours and sizes</li>
-          <li>Paystack checkout ready</li>
+          <li>Clear product pages</li>
+          <li>Online checkout with Paystack</li>
+          <li>Easy to use on phones</li>
         </ul>
 
         <a href="https://shoplamiefoods.com/"
            target="_blank" rel="noopener noreferrer"
            class="text-link">
-          View Lamie Foods Live
+          View Lamie Foods live
         </a>
       </div>
     </div>
@@ -166,26 +177,28 @@
   <section id="process" class="section section-white" aria-labelledby="process-title">
     <div class="container">
       <div class="section-intro reveal">
-        <h2 id="process-title" class="section-title">What you get in 14 days</h2>
+        <h2 id="process-title" class="section-title">How it works</h2>
       </div>
 
       <ol class="timeline" role="list">
         <li class="timeline-step reveal">
-          <p class="timeline-meta">Step 1 · Day 1</p>
-          <h3 class="timeline-title">A short call</h3>
-          <p class="section-text">We learn your brand, your menu, your customers and your goals.</p>
+          <p class="timeline-meta">Step 1</p>
+          <h3 class="timeline-title">We learn how your business runs</h3>
+          <p class="section-text">We start with a short call. You tell us what you sell, how customers book or order today, and which questions you answer most often.</p>
         </li>
         <li class="timeline-step reveal">
-          <p class="timeline-meta">Step 2 · Day 7</p>
-          <h3 class="timeline-title">A preview to review</h3>
-          <p class="section-text">You see the design and the menu and ordering flow, and you request changes.</p>
+          <p class="timeline-meta">Step 2</p>
+          <h3 class="timeline-title">You review and test it</h3>
+          <p class="section-text">We show you the design and let you test the chat and booking flow with real questions from your customers. You tell us what to change.</p>
         </li>
         <li class="timeline-step reveal">
-          <p class="timeline-meta">Step 3 · Day 14</p>
-          <h3 class="timeline-title">Live with ordering and checkout</h3>
-          <p class="section-text">Your site goes live, customers can order online, and we stay on for 1 month to support you.</p>
+          <p class="timeline-meta">Step 3</p>
+          <h3 class="timeline-title">We launch it with you</h3>
+          <p class="section-text">We put the site or app live, check that bookings and payments work, and adjust the chat answers based on what customers actually ask.</p>
         </li>
       </ol>
+
+      <p class="section-text process-note">Before we start, we agree on what we are building, what it will cost and when it will be ready.</p>
     </div>
   </section>
 
@@ -194,55 +207,61 @@
     <div class="container">
       <div class="section-intro reveal">
         <h2 id="build-title" class="section-title">What we build</h2>
+        <p class="section-text">Choose what your business needs now. Add the rest later as you grow.</p>
       </div>
 
       <div class="deliverables">
         <article class="deliverable reveal">
-          <h3 class="deliverable-title">Custom branded website</h3>
-          <p class="section-text">Built around your brand, your menu and your colors. Not a template.</p>
+          <h3 class="deliverable-title">Websites</h3>
+          <p class="section-text">A clear, fast website that shows what you offer, where you are and how to book or order. Designed for your business, not copied from a template.</p>
         </article>
         <article class="deliverable reveal">
-          <h3 class="deliverable-title">Online ordering and checkout</h3>
-          <p class="section-text">Customers browse your menu and place an order in minutes. Pickup, delivery and reservations, all from your website.</p>
+          <h3 class="deliverable-title">Mobile apps</h3>
+          <p class="section-text">An app customers can use to book, order, pay and manage appointments from their phones. A good fit if you have repeat customers who buy from you often.</p>
         </article>
         <article class="deliverable reveal">
-          <h3 class="deliverable-title">Google Business setup</h3>
-          <p class="section-text">Show up when someone in your area searches for food. We handle the listing so your business appears on the map and in search.</p>
+          <h3 class="deliverable-title">Chat assistant</h3>
+          <p class="section-text">Answers common questions about prices, opening hours, location, services and availability, at any time of day. When a question needs a person, it passes the conversation to you or your team.</p>
+        </article>
+        <article class="deliverable reveal">
+          <h3 class="deliverable-title">Appointment booking</h3>
+          <p class="section-text">Customers see your available times, book a slot and get a reminder. You can reschedule in a few clicks, and take a deposit upfront if you want to reduce missed appointments.</p>
+        </article>
+        <article class="deliverable reveal">
+          <h3 class="deliverable-title">Ordering, payments and Google listing</h3>
+          <p class="section-text">Take card payments for orders and deposits, and set up your Google Business listing so local customers can find your hours, reviews and contact details.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Pricing -->
+  <!-- Starter Package -->
   <section id="pricing" class="section section-white" aria-labelledby="pricing-title">
     <div class="container pricing-wrap">
       <div class="pricing-card reveal">
         <div class="pricing-head">
-          <h2 id="pricing-title" class="pricing-title">Starter Package</h2>
-          <p class="pricing-lead">Perfect for food businesses ready to get online and start getting more customers.</p>
+          <h2 id="pricing-title" class="pricing-title">Starter package</h2>
+          <p class="pricing-lead">A good starting point if you need a better website, faster replies and online booking.</p>
         </div>
 
         <div class="pricing-body">
           <ul class="pricing-list" role="list">
-            <li>Custom branded website</li>
-            <li>Full menu display</li>
-            <li>Online ordering and checkout</li>
+            <li>Website design and build</li>
+            <li>Mobile app option for repeat customers</li>
+            <li>Chat assistant for common questions</li>
+            <li>Appointment booking with reminders</li>
+            <li>Online ordering or deposit payments</li>
             <li>Google Business setup</li>
-            <li>Mobile optimised</li>
+            <li>Works well on phones and computers</li>
             <li>2 rounds of feedback and changes included</li>
-            <li>1 month free support</li>
+            <li>3 months free support</li>
           </ul>
 
-          <p class="pricing-from">Starting from</p>
-          <p class="pricing-amount">$700</p>
+          <p class="pricing-note">The final package depends on what your business needs. We confirm the scope, price and timeline before any work starts.</p>
 
-          <a href="https://wa.me/2347060761165"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-primary pricing-btn">
-            Get Started on WhatsApp
+          <a href="#contact" class="btn btn-primary pricing-btn">
+            Message us on Instagram
           </a>
-
-          <p class="pricing-note">$350 to start, $350 when your site goes live in 14 days. Payment in USD.</p>
         </div>
       </div>
     </div>
@@ -251,15 +270,14 @@
   <!-- Final CTA -->
   <section id="contact" class="section section-cta" aria-labelledby="cta-title">
     <div class="container cta-inner reveal">
-      <h2 id="cta-title" class="cta-title">Ready to get more customers online?</h2>
-      <p class="cta-text">Tell us about your food business. We will show you what your website could look like.</p>
-      <a href="https://wa.me/2347060761165"
-         target="_blank" rel="noopener noreferrer"
-         class="btn btn-white">
-        Start the Conversation on WhatsApp
+      <h2 id="cta-title" class="cta-title">Start with a short conversation.</h2>
+      <p class="cta-text">Message us on Instagram or by email. Tell us what kind of business you run, what customers ask you most, and how you take bookings or orders today. We will reply with what we recommend building first, what it will cost and how long it will take.</p>
+      <!-- TODO: Replace this Instagram placeholder with the live Instagram profile URL when it is opened. -->
+      <a href="#" class="btn btn-white" aria-label="Instagram link coming soon">
+        Message us on Instagram
       </a>
       <p class="cta-email">
-        Or email us at <a href="mailto:tstundes@gmail.com">tstundes@gmail.com</a>
+        Instagram link coming soon. Or email us at <a href="mailto:basilcollectivehq@gmail.com">basilcollectivehq@gmail.com</a>
       </p>
     </div>
   </section>
@@ -271,15 +289,16 @@
           <img src="assets/images/bs.png" alt="" class="footer-logo-img" width="28" height="28">
           Basil Studio
         </p>
-        <p class="footer-tagline">We build websites for food businesses everywhere.</p>
+        <p class="footer-tagline">Websites, mobile apps and booking systems for small businesses.</p>
       </div>
 
       <div>
         <p class="footer-label">Navigate</p>
         <ul class="footer-links" role="list">
-          <li><a href="#work">Our Work</a></li>
-          <li><a href="#process">14 Days</a></li>
-          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#work">Our work</a></li>
+          <li><a href="#build">What we build</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#pricing">Starter package</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -288,19 +307,13 @@
         <p class="footer-label">Contact</p>
         <ul class="footer-links" role="list">
           <li>
-            <a href="https://instagram.com/basilstudio.ng"
-               target="_blank" rel="noopener noreferrer">
-              Instagram
+            <!-- TODO: Replace this Instagram placeholder with the live Instagram profile URL when it is opened. -->
+            <a href="#" aria-label="Instagram link coming soon">
+              Instagram (coming soon)
             </a>
           </li>
           <li>
-            <a href="https://wa.me/2347060761165"
-               target="_blank" rel="noopener noreferrer">
-              WhatsApp
-            </a>
-          </li>
-          <li>
-            <a href="mailto:tstundes@gmail.com">Email</a>
+            <a href="mailto:basilcollectivehq@gmail.com">basilcollectivehq@gmail.com</a>
           </li>
         </ul>
       </div>
@@ -308,7 +321,7 @@
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span>Built for food businesses everywhere.</span>
+        <span>Built for businesses that take bookings and orders.</span>
         <span>&copy; 2026 Basil Studio</span>
       </div>
     </div>
