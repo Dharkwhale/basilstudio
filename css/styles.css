@@ -1304,3 +1304,15 @@ button:focus-visible {
     transform: none;
   }
 }
+
+/* Mobile footer gutter: keep text off the screen edges on phones.
+   Desktop is untouched because this only applies below 720px. */
+@media (max-width: 719px) {
+  .footer {
+    padding-inline: 1.25rem;
+  }
+
+  .footer .container {
+    width: 100%;
+  }
+}
